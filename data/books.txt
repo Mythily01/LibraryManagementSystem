@@ -1,0 +1,5 @@
+B1|The Pragmatic Programmer|Andrew Hunt|Software Engineering|1999|false
+B2|Clean Code|Robert C. Martin|Software Engineering|2008|true
+B3|Introduction to Algorithms|Thomas H. Cormen|Computer Science|2009|true
+B4|Automata and Formal Languages|John E. Hopcroft|Theory of Computation|2006|true
+B5|Digital Design|M. Morris Mano|Digital Electronics|2012|true
